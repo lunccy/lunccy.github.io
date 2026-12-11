@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Артем - Python Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключаем шрифт и иконки -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Навигация -->
+    <nav>
+        <div class="logo">AT</div>
+        <ul class="nav-links">
+            <li><a href="#about">Обо мне</a></li>
+            <li><a href="#projects">Проекты</a></li>
+            <li><a href="#contact">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <!-- Главный экран -->
+    <header id="about" class="hero">
+        <div class="hero-content">
+            <h1>Привет, я <span class="highlight">Артем</span></h1>
+            <h2>Python Developer & Telegram Bot Creator</h2>
+            <p>Пишу ботов, парсеры и автоматизирую бизнес-процессы. Превращаю рутину в код.</p>
+            <a href="#projects" class="btn">Посмотреть работы</a>
+        </div>
+    </header>
+
+    <!-- Секция с проектами -->
+    <section id="projects" class="projects">
+        <h2 class="section-title">Мои проекты</h2>
+        <div class="grid">
+
+            <!-- Карточка 1: Бот погоды -->
+            <div class="card" data-project="weather">
+                <div class="card-icon"><i class="fas fa-cloud-sun"></i></div>
+                <h3>Weather Bot</h3>
+                <p>Telegram-бот, который показывает текущую погоду и прогноз на неделю с генерацией красивых картинок. Работает с базой данных и планировщиком задач.</p>
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Aiogram</span>
+                    <span>Pillow</span>
+                </div>
+            </div>
+
+            <!-- Карточка 2: Парсер -->
+            <div class="card" data-project="parser">
+                <div class="card-icon"><i class="fas fa-book-open"></i></div>
+                <h3>Book Parser Bot</h3>
+                <p>Бот-парсер, который собирает данные о книгах с сайта, конвертирует валюты по актуальному курсу и отправляет готовый Excel-файл.</p>
+                <div class="tags">
+                    <span>Python</span>
+                    <span>BeautifulSoup</span>
+                    <span>Pandas</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Подвал / Контакты -->
+    <footer id="contact">
+        <h2>Давай работать вместе</h2>
+        <p>Ищешь разработчика для автоматизации? Напиши мне.</p>
+        <div class="socials">
+            <a href="https://github.com/lunccy" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://t.me/processoravangarik" target="_blank"><i class="fab fa-telegram"></i></a>
+        </div>
+        <p class="copyright">&copy; 2026 Artem. Built with Python & Coffee.</p>
+    </footer>
+        <!-- Модальное окно для видео -->
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <!-- Плеер -->
+            <video id="demoVideo" controls>
+                <source src="weather_demo.mp4" type="video/mp4">
+                Ваш браузер не поддерживает видео.
+            </video>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

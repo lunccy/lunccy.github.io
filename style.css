@@ -1,0 +1,249 @@
+/* --- БАЗОВЫЕ НАСТРОЙКИ --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0a192f; /* Темно-синий фон */
+    color: #8892b0; /* Светло-серый текст */
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: #ccd6f6; /* Белый цвет для заголовков */
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* --- НАВИГАЦИЯ --- */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: rgba(10, 25, 47, 0.9);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: #64ffda; /* Акцентный бирюзовый цвет */
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #64ffda;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #ccd6f6;
+}
+
+/* --- ГЛАВНЫЙ ЭКРАН (HERO) --- */
+.hero {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    margin-bottom: 10px;
+}
+
+.hero .highlight {
+    color: #64ffda;
+}
+
+.hero h2 {
+    font-size: 2rem;
+    color: #8892b0;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto 40px;
+    font-size: 1.2rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    border: 1px solid #64ffda;
+    color: #64ffda;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: rgba(100, 255, 218, 0.1);
+    transform: translateY(-3px);
+}
+
+/* --- СЕКЦИЯ ПРОЕКТОВ --- */
+.projects {
+    padding: 100px 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Адаптивная сетка */
+    gap: 30px;
+}
+
+.card {
+    background-color: #112240; /* Цвет карточек */
+    padding: 30px;
+    border-radius: 10px;
+    transition: 0.3s;
+    box-shadow: 0 10px 30px -15px rgba(2, 12, 27, 0.7);
+}
+
+.card:hover {
+    transform: translateY(-7px); /* Эффект приподнимания при наведении */
+}
+
+.card-icon {
+    font-size: 40px;
+    color: #64ffda;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.tags {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.tags span {
+    font-size: 0.8rem;
+    background-color: #0a192f;
+    color: #64ffda;
+    padding: 5px 10px;
+    border-radius: 15px;
+}
+
+/* --- ПОДВАЛ --- */
+footer {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.socials {
+    margin: 30px 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.socials a {
+    font-size: 30px;
+    color: #64ffda;
+}
+
+.socials a:hover {
+    color: #ccd6f6;
+}
+
+.copyright {
+    font-size: 0.9rem;
+    margin-top: 50px;
+    opacity: 0.5;
+}
+
+/* --- АДАПТИВНОСТЬ --- */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2.5rem; }
+    .hero h2 { font-size: 1.5rem; }
+    nav { padding: 20px; flex-direction: column; gap: 15px; }
+}
+.hidden { opacity: 0; transform: translateY(30px); transition: all 1s; }
+.show { opacity: 1; transform: translateY(0); }
+
+/* --- МОДАЛЬНОЕ ОКНО --- */
+.modal {
+    display: none; /* Скрыто по умолчанию */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(10, 25, 47, 0.95); /* Темный фон с прозрачностью */
+    backdrop-filter: blur(5px);
+    align-items: center;
+    justify-content: center;
+}
+
+.modal.show-modal {
+    display: flex;
+}
+
+.modal-content {
+    position: relative;
+    max-width: 800px;
+    width: 90%;
+    background-color: #112240;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.modal-content video {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.close-btn {
+    position: absolute;
+    top: -50px;
+    right: 0;
+    color: #64ffda;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.close-btn:hover {
+    color: #ccd6f6;
+}
+
+/* Чтобы карточки понимали, что они кликабельны */
+.card {
+    cursor: pointer; 
+}
