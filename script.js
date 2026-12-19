@@ -22,7 +22,8 @@ const closeBtn = document.querySelector('.close-btn');
 // Источники видео для разных проектов
 const videoSources = {
     'weather': 'weather_demo.mp4',
-    'parser': 'parser_demo.mp4' 
+    'parser': 'parser_demo.mp4',
+    'booking': 'booking_demo.mp4' 
 };
 
 // Открытие при клике на карточку
